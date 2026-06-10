@@ -1,0 +1,31 @@
+# GamerHub Pro - robots.txt
+# تحسين محركات البحث وإدارة زحف المحركات
+
+# السماح لجميع محركات البحث
+User-agent: *
+Allow: /
+Disallow: /admin/
+Disallow: /private/
+Disallow: /*.pdf$
+Disallow: /cgi-bin/
+Disallow: /temp/
+
+# Google خاص
+User-agent: Googlebot
+Allow: /
+Crawl-delay: 0
+
+# Bingbot خاص
+User-agent: Bingbot
+Allow: /
+Crawl-delay: 1
+
+# Exclude specific crawlers if needed
+User-agent: MJ12bot
+Disallow: /
+
+# قائمة السياق
+Sitemap: https://gamerhubpro.com/sitemap.xml
+
+# معلومات التحديث
+# آخر تعديل: 10 يونيو 2026

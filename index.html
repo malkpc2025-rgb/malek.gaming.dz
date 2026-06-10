@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="مدونة الألعاب الاحترافية - أحدث الألعاب والتحديثات والتحميلات">
+    <meta name="keywords" content="ألعاب، تحميل، ألعاب الفيديو، gaming، reviews">
+    <title>GamerHub Pro - مدونة الألعاب المحترفة</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+</head>
+
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <i class="fas fa-gamepad"></i>
+                <span>GamerHub Pro</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link active">الرئيسية</a></li>
+                <li><a href="#games" class="nav-link">الألعاب</a></li>
+                <li><a href="#reviews" class="nav-link">التقييمات</a></li>
+                <li><a href="#news" class="nav-link">الأخبار</a></li>
+                <li><a href="#download" class="nav-link">التحميل</a></li>
+                <li><a href="#contact" class="nav-link">التواصل</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 3D Canvas Hero Section -->
+    <section id="home" class="hero">
+        <canvas id="canvas3d"></canvas>
+        <div class="hero-content">
+            <h1 class="hero-title">مرحباً بك في GamerHub Pro</h1>
+            <p class="hero-subtitle">أكبر مدونة متخصصة في الألعاب والتحميلات</p>
+            <button class="cta-button">استكشف الألعاب</button>
+        </div>
+    </section>
+
+    <!-- Featured Games Section -->
+    <section id="games" class="featured-games">
+        <div class="section-header">
+            <h2>الألعاب المميزة</h2>
+            <p>أحدث وأفضل الألعاب</p>
+        </div>
+        <div class="games-grid">
+            <div class="game-card" data-game="1">
+                <div class="game-image" style="background: url('https://cdn2.unrealengine.com/eula-4-1920x1080-8cd54d42e08b.jpg') center/cover;">
+                </div>
+                <h3>Elden Ring</h3>
+                <p class="rating"><i class="fas fa-star"></i> 4.8/5</p>
+                <p class="game-desc">لعبة RPG أسطورية بعالم مفتوح شاسع</p>
+                <div class="game-specs">
+                    <span class="spec">الحجم: 60GB</span>
+                    <span class="spec">الفئة: RPG</span>
+                </div>
+                <button class="download-btn">تحميل اللعبة</button>
+            </div>
+
+            <div class="game-card" data-game="2">
+                <div class="game-image" style="background: url('https://i.ytimg.com/vi/ouHhV5hKfqM/maxresdefault.jpg') center/cover;">
+                </div>
+                <h3>Cyberpunk 2077</h3>
+                <p class="rating"><i class="fas fa-star"></i> 4.5/5</p>
+                <p class="game-desc">لعبة أكشن في مدينة مستقبلية</p>
+                <div class="game-specs">
+                    <span class="spec">الحجم: 150GB</span>
+                    <span class="spec">الفئة: Action RPG</span>
+                </div>
+                <button class="download-btn">تحميل اللعبة</button>
+            </div>
+
+            <div class="game-card" data-game="3">
+                <div class="game-image" style="background: url('https://images.igdb.com/igdb/image/upload/t_cover_big/co23fz.jpg') center/cover;">
+                </div>
+                <h3>Forza Horizon 5</h3>
+                <p class="rating"><i class="fas fa-star"></i> 4.9/5</p>
+                <p class="game-desc">لعبة سباق مثيرة بجودة عالية جداً</p>
+                <div class="game-specs">
+                    <span class="spec">الحجم: 120GB</span>
+                    <span class="spec">الفئة: Racing</span>
+                </div>
+                <button class="download-btn">تحميل اللعبة</button>
+            </div>
+
+            <div class="game-card" data-game="4">
+                <div class="game-image" style="background: url('https://images.igdb.com/igdb/image/upload/t_cover_big/co1r67.jpg') center/cover;">
+                </div>
+                <h3>The Last of Us</h3>
+                <p class="rating"><i class="fas fa-star"></i> 4.7/5</p>
+                <p class="game-desc">قصة درامية مؤثرة جداً</p>
+                <div class="game-specs">
+                    <span class="spec">الحجم: 90GB</span>
+                    <span class="spec">الفئة: Adventure</span>
+                </div>
+                <button class="download-btn">تحميل اللعبة</button>
+            </div>
+
+            <div class="game-card" data-game="5">
+                <div class="game-image" style="background: url('https://images.igdb.com/igdb/image/upload/t_cover_big/co5nyx.jpg') center/cover;">
+                </div>
+                <h3>Baldur's Gate 3</h3>
+                <p class="rating"><i class="fas fa-star"></i> 4.8/5</p>
+                <p class="game-desc">لعبة RPG تفاعلية بخيارات لا محدودة</p>
+                <div class="game-specs">
+                    <span class="spec">الحجم: 140GB</span>
+                    <span class="spec">الفئة: RPG</span>
+                </div>
+                <button class="download-btn">تحميل اللعبة</button>
+            </div>
+
+            <div class="game-card" data-game="6">
+                <div class="game-image" style="background: url('https://images.igdb.com/igdb/image/upload/t_cover_big/co5nyx.jpg') center/cover;">
+                </div>
+                <h3>Hogwarts Legacy</h3>
+                <p class="rating"><i class="fas fa-star"></i> 4.6/5</p>
+                <p class="game-desc">اكتشف عالم هوجوارتس السحري</p>
+                <div class="game-specs">
+                    <span class="spec">الحجم: 100GB</span>
+                    <span class="spec">الفئة: RPG</span>
+                </div>
+                <button class="download-btn">تحميل اللعبة</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Game Reviews Section -->
+    <section id="reviews" class="reviews-section">
+        <div class="section-header">
+            <h2>تقييمات الألعاب</h2>
+            <p>آراء متخصصة وشاملة</p>
+        </div>
+        <div class="reviews-container">
+            <div class="review-card">
+                <div class="review-header">
+                    <img class="reviewer-avatar"
+                        src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='50' height='50'%3E%3Crect fill='%23667eea' width='50' height='50'/%3E%3Ctext x='50%' y='50%' font-size='24' fill='white' text-anchor='middle' dy='0.3em'%3EA%3C/text%3E%3C/svg%3E"
+                        alt="reviewer">
+                    <div class="reviewer-info">
+                        <h4>أحمد محمد</h4>
+                        <span class="review-date">2 يونيو 2026</span>
+                    </div>
+                </div>
+                <h3>تقييم Elden Ring - لعبة عصرية</h3>
+                <div class="review-rating">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                </div>
+                <p>لعبة رائعة جداً بتصميم عالمي متقدم وتحديات مشوقة. الرسومات مذهلة والسيناريو مجنون!</p>
+                <div class="review-tags">
+                    <span class="tag">تصميم ممتاز</span>
+                    <span class="tag">قصة جميلة</span>
+                    <span class="tag">قابلة للعب</span>
+                </div>
+            </div>
+
+            <div class="review-card">
+                <div class="review-header">
+                    <img class="reviewer-avatar"
+                        src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='50' height='50'%3E%3Crect fill='%23f5576c' width='50' height='50'/%3E%3Ctext x='50%' y='50%' font-size='24' fill='white' text-anchor='middle' dy='0.3em'%3EF%3C/text%3E%3C/svg%3E"
+                        alt="reviewer">
+                    <div class="reviewer-info">
+                        <h4>فاطمة علي</h4>
+                        <span class="review-date">1 يونيو 2026</span>
+                    </div>
+                </div>
+                <h3>تقييم Cyberpunk 2077 - المدينة المستقبلية</h3>
+                <div class="review-rating">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="far fa-star"></i>
+                </div>
+                <p>لعبة أكشن رائعة مع قصة مثيرة جداً. الرسومات استثنائية لكن تحتاج معالج قوي جداً.</p>
+                <div class="review-tags">
+                    <span class="tag">رسومات 4K</span>
+                    <span class="tag">أكشن مثير</span>
+                    <span class="tag">متطلبات عالية</span>
+                </div>
+            </div>
+
+            <div class="review-card">
+                <div class="review-header">
+                    <img class="reviewer-avatar"
+                        src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='50' height='50'%3E%3Crect fill='%2300f2fe' width='50' height='50'/%3E%3Ctext x='50%' y='50%' font-size='24' fill='white' text-anchor='middle' dy='0.3em'%3EM%3C/text%3E%3C/svg%3E"
+                        alt="reviewer">
+                    <div class="reviewer-info">
+                        <h4>محمود أحمد</h4>
+                        <span class="review-date">31 مايو 2026</span>
+                    </div>
+                </div>
+                <h3>تقييم Forza Horizon 5 - سباقات مثالية</h3>
+                <div class="review-rating">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                </div>
+                <p>أفضل لعبة سباق حتى الآن. الرسومات خيالية والقيادة واقعية جداً. تجربة لا تنسى!</p>
+                <div class="review-tags">
+                    <span class="tag">سباقات سريعة</span>
+                    <span class="tag">رسومات عالية</span>
+                    <span class="tag">متعة نقية</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- News Section -->
+    <section id="news" class="news-section">
+        <div class="section-header">
+            <h2>آخر الأخبار</h2>
+            <p>تابع أحدث أخبار عالم الألعاب</p>
+        </div>
+        <div class="news-grid">
+            <article class="news-card">
+                <div class="news-image" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);"></div>
+                <div class="news-content">
+                    <span class="news-category">إطلاقات جديدة</span>
+                    <h3>إطلاق الجزء الثاني من Elden Ring!</h3>
+                    <p>تم الإعلان رسمياً عن إطلاق الجزء الثاني مع محتوى إضافي ضخم</p>
+                    <span class="news-date"><i class="far fa-calendar"></i> 5 يونيو 2026</span>
+                </div>
+            </article>
+
+            <article class="news-card">
+                <div class="news-image" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);"></div>
+                <div class="news-content">
+                    <span class="news-category">تحديثات</span>
+                    <h3>تحديث ضخم لـ Cyberpunk 2077</h3>
+                    <p>تحديث جديد يضيف محتوى جديد وتصحيحات أداء مهمة</p>
+                    <span class="news-date"><i class="far fa-calendar"></i> 3 يونيو 2026</span>
+                </div>
+            </article>
+
+            <article class="news-card">
+                <div class="news-image" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);"></div>
+                <div class="news-content">
+                    <span class="news-category">بطولات</span>
+                    <h3>بطولة عالمية في Forza Horizon 5</h3>
+                    <p>مسابقة عالمية برصيد جوائز 5 ملايين دولار</p>
+                    <span class="news-date"><i class="far fa-calendar"></i> 1 يونيو 2026</span>
+                </div>
+            </article>
+
+            <article class="news-card">
+                <div class="news-image" style="background: linear-gradient(135deg, #fa709a 0%, #fee140 100%);"></div>
+                <div class="news-content">
+                    <span class="news-category">تقنيات</span>
+                    <h3>شاشات OLED الجديدة للألعاب</h3>
+                    <p>تقنيات عرض جديدة لتحسين تجربة اللعب</p>
+                    <span class="news-date"><i class="far fa-calendar"></i> 29 مايو 2026</span>
+                </div>
+            </article>
+
+            <article class="news-card">
+                <div class="news-image" style="background: linear-gradient(135deg, #a8edea 0%, #fed6e3 100%);"></div>
+                <div class="news-content">
+                    <span class="news-category">أكاديمي</span>
+                    <h3>الجزء الثالث من Baldur's Gate في الطريق</h3>
+                    <p>الإعلان عن خطط للجزء الثالث مع محتوى جديد مثير</p>
+                    <span class="news-date"><i class="far fa-calendar"></i> 28 مايو 2026</span>
+                </div>
+            </article>
+
+            <article class="news-card">
+                <div class="news-image" style="background: linear-gradient(135deg, #ff9a56 0%, #ff6a88 100%);"></div>
+                <div class="news-content">
+                    <span class="news-category">استديوهات</span>
+                    <h3>Hogwarts Legacy يحطم أرقام المبيعات</h3>
+                    <p>اللعبة تصل إلى 12 مليون نسخة مباعة في أسبوع واحد</p>
+                    <span class="news-date"><i class="far fa-calendar"></i> 25 مايو 2026</span>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <!-- Download Section -->
+    <section id="download" class="download-section">
+        <div class="section-header">
+            <h2>مركز التحميل</h2>
+            <p>حمل ألعابك المفضلة بسهولة</p>
+        </div>
+        <div class="download-container">
+            <div class="download-method">
+                <div class="method-icon" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);">
+                    <i class="fab fa-steam"></i>
+                </div>
+                <h3>Steam</h3>
+                <p>منصة البخار الرسمية للألعاب</p>
+                <a href="https://store.steampowered.com" class="download-link" target="_blank">
+                    <i class="fas fa-external-link-alt"></i> توجيه إلى Steam
+                </a>
+            </div>
+
+            <div class="download-method">
+                <div class="method-icon" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);">
+                    <i class="fab fa-microsoft"></i>
+                </div>
+                <h3>Epic Games</h3>
+                <p>منصة Epic Games للألعاب</p>
+                <a href="https://www.epicgames.com/store" class="download-link" target="_blank">
+                    <i class="fas fa-external-link-alt"></i> توجيه إلى Epic Games
+                </a>
+            </div>
+
+            <div class="download-method">
+                <div class="method-icon" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);">
+                    <i class="fas fa-gamepad"></i>
+                </div>
+                <h3>PlayStation Store</h3>
+                <p>متجر ألعاب بلايستيشن</p>
+                <a href="https://store.playstation.com" class="download-link" target="_blank">
+                    <i class="fas fa-external-link-alt"></i> توجيه إلى PS Store
+                </a>
+            </div>
+
+            <div class="download-method">
+                <div class="method-icon" style="background: linear-gradient(135deg, #fa709a 0%, #fee140 100%);">
+                    <i class="fab fa-xbox"></i>
+                </div>
+                <h3>Xbox Game Pass</h3>
+                <p>خدمة اشتراك الألعاب من مايكروسوفت</p>
+                <a href="https://www.xbox.com/en-US/xbox-game-pass" class="download-link" target="_blank">
+                    <i class="fas fa-external-link-alt"></i> توجيه إلى Xbox
+                </a>
+            </div>
+
+            <div class="download-method">
+                <div class="method-icon" style="background: linear-gradient(135deg, #a8edea 0%, #fed6e3 100%);">
+                    <i class="fab fa-app-store"></i>
+                </div>
+                <h3>App Store</h3>
+                <p>متجر ألعاب iOS والتطبيقات</p>
+                <a href="https://apps.apple.com" class="download-link" target="_blank">
+                    <i class="fas fa-external-link-alt"></i> توجيه إلى App Store
+                </a>
+            </div>
+
+            <div class="download-method">
+                <div class="method-icon" style="background: linear-gradient(135deg, #ff9a56 0%, #ff6a88 100%);">
+                    <i class="fab fa-google-play"></i>
+                </div>
+                <h3>Google Play</h3>
+                <p>متجر ألعاب أندرويد</p>
+                <a href="https://play.google.com" class="download-link" target="_blank">
+                    <i class="fas fa-external-link-alt"></i> توجيه إلى Google Play
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+        <div class="section-header">
+            <h2>اتصل بنا</h2>
+            <p>نحن هنا لخدمتك</p>
+        </div>
+        <div class="contact-content">
+            <form class="contact-form" id="contactForm">
+                <div class="form-group">
+                    <label for="name">الاسم الكامل</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">البريد الإلكتروني</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="subject">الموضوع</label>
+                    <input type="text" id="subject" name="subject" required>
+                </div>
+                <div class="form-group">
+                    <label for="message">الرسالة</label>
+                    <textarea id="message" name="message" rows="5" required></textarea>
+                </div>
+                <button type="submit" class="submit-btn">إرسال الرسالة</button>
+            </form>
+
+            <div class="contact-info">
+                <div class="info-item">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <div>
+                        <h4>العنوان</h4>
+                        <p>الدول العربية</p>
+                    </div>
+                </div>
+                <div class="info-item">
+                    <i class="fas fa-phone"></i>
+                    <div>
+                        <h4>الهاتف</h4>
+                        <p>+966 50 123 4567</p>
+                    </div>
+                </div>
+                <div class="info-item">
+                    <i class="fas fa-envelope"></i>
+                    <div>
+                        <h4>البريد الإلكتروني</h4>
+                        <p>info@gamerhubpro.com</p>
+                    </div>
+                </div>
+                <div class="info-item">
+                    <i class="fas fa-clock"></i>
+                    <div>
+                        <h4>ساعات العمل</h4>
+                        <p>24/7 متاح دائماً</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>GamerHub Pro</h3>
+                <p>أكبر مدونة متخصصة في الألعاب والتحميلات. نقدم أحدث الألعاب والتقييمات والأخبار.</p>
+                <div class="social-links">
+                    <a href="#" class="social-link"><i class="fab fa-facebook"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-youtube"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+            <div class="footer-section">
+                <h3>روابط سريعة</h3>
+                <ul>
+                    <li><a href="#home">الرئيسية</a></li>
+                    <li><a href="#games">الألعاب</a></li>
+                    <li><a href="#reviews">التقييمات</a></li>
+                    <li><a href="#news">الأخبار</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>الفئات</h3>
+                <ul>
+                    <li><a href="#">ألعاب الأكشن</a></li>
+                    <li><a href="#">ألعاب المغامرات</a></li>
+                    <li><a href="#">ألعاب السباق</a></li>
+                    <li><a href="#">ألعاب الألغاز</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>معلومات</h3>
+                <ul>
+                    <li><a href="#">سياسة الخصوصية</a></li>
+                    <li><a href="#">شروط الاستخدام</a></li>
+                    <li><a href="#">اتصل بنا</a></li>
+                    <li><a href="#">حول الموقع</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 GamerHub Pro | تم التطوير بواسطة <strong>Malek Meddahi</strong> | جميع الحقوق محفوظة | تصميم احترافي متقدم</p>
+        </div>
+    </footer>
+
+    <!-- Modal for game details -->
+    <div id="gameModal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <div id="modalBody"></div>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>

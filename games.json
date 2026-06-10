@@ -1,0 +1,204 @@
+{
+    "games": [
+        {
+            "id": 1,
+            "name": "Elden Ring",
+            "rating": 4.8,
+            "category": "RPG",
+            "size": "60GB",
+            "image": "https://cdn2.unrealengine.com/eula-4-1920x1080-8cd54d42e08b.jpg",
+            "description": "لعبة RPG أسطورية بعالم مفتوح شاسع",
+            "fullDescription": "Elden Ring هي لعبة عصرية تجمع بين أسلوب Dark Souls الكلاسيكي مع عالم مفتوح شاسع. اللعبة توفر تحديات مشوقة جداً مع أسلوب قتالي متقدم.",
+            "releaseDate": "2022-02-25",
+            "developer": "FromSoftware",
+            "platforms": [
+                "PC",
+                "PS4",
+                "PS5",
+                "Xbox One",
+                "Xbox Series X"
+            ],
+            "downloadLinks": {
+                "steam": "https://store.steampowered.com/app/570940",
+                "epicGames": "https://www.epicgames.com",
+                "ps": "https://store.playstation.com",
+                "xbox": "https://www.xbox.com"
+            }
+        },
+        {
+            "id": 2,
+            "name": "Cyberpunk 2077",
+            "rating": 4.5,
+            "category": "Action RPG",
+            "size": "150GB",
+            "image": "https://i.ytimg.com/vi/ouHhV5hKfqM/maxresdefault.jpg",
+            "description": "لعبة أكشن في مدينة مستقبلية",
+            "fullDescription": "Cyberpunk 2077 لعبة أكشن RPG تدور أحداثها في مدينة مستقبلية خيالية. تتميز بجودة رسومات عالية جداً وقصة مشوقة.",
+            "releaseDate": "2020-12-10",
+            "developer": "CD Projekt Red",
+            "platforms": [
+                "PC",
+                "PS4",
+                "PS5",
+                "Xbox One",
+                "Xbox Series X"
+            ],
+            "downloadLinks": {
+                "steam": "https://store.steampowered.com/app/1091500",
+                "epicGames": "https://www.epicgames.com",
+                "gog": "https://www.gog.com"
+            }
+        },
+        {
+            "id": 3,
+            "name": "Forza Horizon 5",
+            "rating": 4.9,
+            "category": "Racing",
+            "size": "120GB",
+            "image": "https://images.igdb.com/igdb/image/upload/t_cover_big/co23fz.jpg",
+            "description": "لعبة سباق مثيرة بجودة عالية جداً",
+            "fullDescription": "Forza Horizon 5 توفر تجربة سباق لا تنسى مع رسومات خيالية وقيادة واقعية جداً.",
+            "releaseDate": "2021-11-09",
+            "developer": "Playground Games",
+            "platforms": [
+                "PC",
+                "Xbox One",
+                "Xbox Series X"
+            ],
+            "downloadLinks": {
+                "steam": "https://store.steampowered.com",
+                "xbox": "https://www.xbox.com",
+                "gamePass": "https://www.xbox.com/xbox-game-pass"
+            }
+        },
+        {
+            "id": 4,
+            "name": "The Last of Us",
+            "rating": 4.7,
+            "category": "Adventure",
+            "size": "90GB",
+            "image": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1r67.jpg",
+            "description": "قصة درامية مؤثرة جداً",
+            "fullDescription": "The Last of Us قصة درامية عميقة تتابع رحلة شخصيتين عبر عالم مرعب.",
+            "releaseDate": "2013-06-14",
+            "developer": "Naughty Dog",
+            "platforms": [
+                "PS3",
+                "PS4"
+            ],
+            "downloadLinks": {
+                "ps": "https://store.playstation.com"
+            }
+        },
+        {
+            "id": 5,
+            "name": "Baldur's Gate 3",
+            "rating": 4.8,
+            "category": "RPG",
+            "size": "140GB",
+            "image": "https://images.igdb.com/igdb/image/upload/t_cover_big/co5nyx.jpg",
+            "description": "لعبة RPG تفاعلية بخيارات لا محدودة",
+            "fullDescription": "Baldur's Gate 3 توفر تجربة RPG فريدة مع خيارات لا محدودة وقصص متعددة.",
+            "releaseDate": "2023-08-03",
+            "developer": "Larian Studios",
+            "platforms": [
+                "PC",
+                "PS5",
+                "Xbox Series X"
+            ],
+            "downloadLinks": {
+                "steam": "https://store.steampowered.com/app/1238140",
+                "gog": "https://www.gog.com",
+                "ps": "https://store.playstation.com"
+            }
+        },
+        {
+            "id": 6,
+            "name": "Hogwarts Legacy",
+            "rating": 4.6,
+            "category": "RPG",
+            "size": "100GB",
+            "image": "https://images.igdb.com/igdb/image/upload/t_cover_big/co5nyx.jpg",
+            "description": "اكتشف عالم هوجوارتس السحري",
+            "fullDescription": "Hogwarts Legacy تأخذك إلى عالم هوجوارتس السحري لتعيش تجربة لا تنسى.",
+            "releaseDate": "2023-02-10",
+            "developer": "Avalanche Software",
+            "platforms": [
+                "PC",
+                "PS4",
+                "PS5",
+                "Xbox One",
+                "Xbox Series X"
+            ],
+            "downloadLinks": {
+                "steam": "https://store.steampowered.com/app/990080",
+                "epicGames": "https://www.epicgames.com",
+                "ps": "https://store.playstation.com"
+            }
+        }
+    ],
+    "news": [
+        {
+            "id": 1,
+            "title": "إطلاق الجزء الثاني من Elden Ring!",
+            "category": "إطلاقات جديدة",
+            "description": "تم الإعلان رسمياً عن إطلاق الجزء الثاني مع محتوى إضافي ضخم",
+            "date": "2026-06-05",
+            "content": "FromSoftware أعلنت رسمياً عن Elden Ring Part 2 مع محتوى إضافي ضخم جداً.",
+            "image": "elden-ring-2.jpg"
+        },
+        {
+            "id": 2,
+            "title": "تحديث ضخم لـ Cyberpunk 2077",
+            "category": "تحديثات",
+            "description": "تحديث جديد يضيف محتوى جديد وتصحيحات أداء مهمة",
+            "date": "2026-06-03",
+            "content": "CD Projekt Red أطلقت تحديث جديد يحسن الأداء بشكل كبير.",
+            "image": "cyberpunk-update.jpg"
+        },
+        {
+            "id": 3,
+            "title": "بطولة عالمية في Forza Horizon 5",
+            "category": "بطولات",
+            "description": "مسابقة عالمية برصيد جوائز 5 ملايين دولار",
+            "date": "2026-06-01",
+            "content": "إطلاق بطولة عالمية بجوائز ضخمة جداً.",
+            "image": "forza-championship.jpg"
+        }
+    ],
+    "features": {
+        "3d_graphics": {
+            "enabled": true,
+            "description": "تصميم ثلاثي الأبعاد متقدم",
+            "library": "Three.js"
+        },
+        "responsive_design": {
+            "enabled": true,
+            "description": "تصميم متجاوب يعمل على جميع الأجهزة"
+        },
+        "dark_theme": {
+            "enabled": true,
+            "description": "مظهر داكن احترافي"
+        },
+        "rtl_support": {
+            "enabled": true,
+            "description": "دعم كامل للغة العربية"
+        },
+        "smooth_animations": {
+            "enabled": true,
+            "description": "تأثيرات وانتقالات سلسة"
+        },
+        "performance_optimized": {
+            "enabled": true,
+            "description": "موقع محسّن للأداء"
+        }
+    },
+    "platformLinks": {
+        "steam": "https://store.steampowered.com",
+        "epicGames": "https://www.epicgames.com/store",
+        "playstation": "https://store.playstation.com",
+        "xbox": "https://www.xbox.com/xbox-game-pass",
+        "appStore": "https://apps.apple.com",
+        "googlePlay": "https://play.google.com"
+    }
+}

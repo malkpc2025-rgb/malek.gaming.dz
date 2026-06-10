@@ -1,0 +1,38 @@
+{
+    "name": "gamerhub-pro",
+    "version": "1.0.0",
+    "description": "مدونة الألعاب المحترفة - مدونة احترافية متقدمة متخصصة في الألعاب والتقييمات",
+    "main": "index.html",
+    "scripts": {
+        "start": "serve .",
+        "dev": "live-server",
+        "build": "echo 'No build needed for static site'",
+        "test": "echo 'No tests configured'"
+    },
+    "keywords": [
+        "gaming",
+        "blog",
+        "ألعاب",
+        "مدونة",
+        "reviews",
+        "تقييمات",
+        "3D",
+        "web",
+        "site"
+    ],
+    "author": "Malek Meddahi",
+    "owner": "Malek Meddahi",
+    "license": "MIT",
+    "devDependencies": {},
+    "dependencies": {
+        "three": "^128.0.0"
+    },
+    "repository": {
+        "type": "git",
+        "url": "https://github.com/gamerhub/pro"
+    },
+    "bugs": {
+        "url": "https://github.com/gamerhub/pro/issues"
+    },
+    "homepage": "https://gamerhubpro.com"
+}
